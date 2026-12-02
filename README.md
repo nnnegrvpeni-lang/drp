@@ -11,9 +11,9 @@
 
 ## Скриншоты
 
-![Скриншот 1](https://i.imgur.com/GHURZfA.png)
-
-![Скриншот 2](https://i.imgur.com/nEivv5y.png)
+| Интерфейс | Статус в Discord |
+| :---: | :---: |
+| <img src="https://i.imgur.com/GHURZfA.png" height="440" alt="Интерфейс drp" /> | <img src="https://i.imgur.com/nEivv5y.png" height="440" alt="Статус в Discord" /> |
 
 ## Сборка и запуск
 
